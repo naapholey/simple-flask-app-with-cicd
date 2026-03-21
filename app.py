@@ -1,4 +1,7 @@
 from flask import Flask
+
+app = Flask(__name__)
+
 def add(x, y):
     return x + y
 
