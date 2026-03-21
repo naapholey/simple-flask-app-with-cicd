@@ -1,6 +1,6 @@
-from flask import Flask
+f"""rom flask import Flask
 
-app = Flask(__name__)
+app = Flask(__name__)"""
 
 def add(x, y):
     return x + y
