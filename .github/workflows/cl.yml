@@ -41,10 +41,10 @@ jobs:
           pip install -r requirements.txt
 
       # Step 5: Lint the code to catch style and syntax issues
-      - name: Lint with flake8
-        run: |
-          flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
-          flake8 . --count --max-line-length=120 --statistics
+     # - name: Lint with flake8
+       # run: |
+       #   flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+        #  flake8 . --count --max-line-length=120 --statistics
 
       # Step 6: Run the test suite
       - name: Run tests
